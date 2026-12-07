@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mirkhamim5-hash.github.io/home-decore/sitemap.xml
